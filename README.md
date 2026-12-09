@@ -20,7 +20,7 @@
 
 | Air Hockey | Bridge Budget | Sling Critters | Cue Workshop |
 |:---:|:---:|:---:|:---:|
-| <img src="media/air_hockey.gif" width="190"> | <img src="media/bridge_budget.gif" width="190"> | <img src="media/sling_critters.gif" width="190"> | <img src="media/cue_workshop.gif" width="190"> |
+| <img src="media/air_hockey.gif" width="165"> | <img src="media/bridge_budget.gif" width="165"> | <img src="media/sling_critters.gif" width="165"> | <img src="media/cue_workshop.gif" width="165"> |
 | Real-time CPU opponent, two-finger same-screen play | Build a truss within budget; a static solver decides which beams fail | Rigid-body physics, damage from impact speed | Pool physics, fouls and a rules-aware CPU |
 
 ## All 41 games
